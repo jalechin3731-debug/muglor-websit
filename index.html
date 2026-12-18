@@ -1,126 +1,173 @@
+ 
 
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#090909">
+<meta name="theme-color" content="#090611">
 <title>MUGLOR — The Monster Has Arrived</title>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta name="description" content="Meet MUGLOR. The orange monster of the meme coin universe.">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
+*{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:#090909;color:#fff;font-family:'Space Grotesk',sans-serif;overflow-x:hidden}
-:root{--orange:#ff6b16;--muted:#aaa}
-nav{height:80px;display:flex;align-items:center;justify-content:space-between;padding:0 7%;border-bottom:1px solid #252525}
-.logo{font-size:27px;font-weight:800;letter-spacing:2px;color:var(--orange)}
-nav a{color:white;text-decoration:none;margin-left:25px;font-size:14px}
-.btn{display:inline-block;background:var(--orange);color:#111;padding:14px 25px;border-radius:8px;font-weight:800;text-decoration:none;transition:.2s}
-.btn:hover{background:#ff914e;transform:translateY(-3px)}
-.hero{min-height:650px;display:flex;align-items:center;justify-content:space-between;padding:70px 9%;gap:35px;background:radial-gradient(ellipse at 75% 45%,#3b1a0c 0%,#090909 55%)}
-.hero-text{max-width:570px}
-.tag{color:var(--orange);font-weight:700;letter-spacing:4px;font-size:12px}
-h1{font-size:clamp(48px,8vw,88px);line-height:.98;margin:25px 0;font-weight:800;letter-spacing:-4px}
+body{background:#090611;color:#fff;font-family:Arial,Helvetica,sans-serif;overflow-x:hidden}
+:root{--orange:#ff7629;--purple:#8b42ff;--muted:#aaa2b8}
+a{text-decoration:none;color:inherit}
+header{height:80px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12;background:#090611;position:sticky;top:0;z-index:10}
+.logo{font-size:27px;font-weight:1000;letter-spacing:3px;color:var(--orange)}
+nav{display:flex;gap:30px;color:#ddd;font-size:14px}
+nav a:hover{color:var(--orange)}
+.btn{display:inline-block;background:linear-gradient(100deg,#ff7629,#ffad42);padding:14px 25px;border-radius:30px;color:#160b08;font-weight:900;transition:.3s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 8px 30px #ff762955}
+.hero{min-height:690px;padding:70px 8%;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px;background:radial-gradient(ellipse at 75% 45%,#4a176d55,transparent 50%),radial-gradient(ellipse at 15% 80%,#ff76291a,transparent 40%)}
+.tag{color:var(--orange);letter-spacing:4px;font-size:12px;font-weight:bold;margin-bottom:25px}
+h1{font-size:clamp(48px,7vw,88px);line-height:.98;font-weight:1000;letter-spacing:-4px}
 h1 span{color:var(--orange)}
-.hero p{color:#bbb;font-size:17px;line-height:1.8;margin-bottom:30px}
-.monster{width:min(390px,85vw);filter:drop-shadow(0 0 45px #ff641b66);animation:float 4s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-17px) rotate(2deg)}}
-section{padding:90px 9%}
-.section-tag{color:var(--orange);letter-spacing:3px;font-size:12px;font-weight:700}
-h2{font-size:clamp(35px,5vw,55px);margin:15px 0 25px}
-.about{background:#111}
-.about p{color:#bbb;line-height:1.9;max-width:760px;font-size:17px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:45px}
-.stat,.token-card{background:#171717;border:1px solid #303030;border-radius:16px;padding:28px}
-.stat strong{display:block;color:var(--orange);font-size:30px;margin-bottom:8px}
-.stat span{color:#aaa;font-size:13px}
-.token-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:35px}
-.token-card h3{color:var(--orange);font-size:25px;margin-bottom:10px}
-.token-card p{color:#bbb;line-height:1.6}
-.community{text-align:center;background:radial-gradient(ellipse at center,#3b1a0c,#090909 70%)}
-.community p{color:#bbb;margin:0 auto 30px;max-width:600px;line-height:1.8}
-footer{padding:30px 7%;border-top:1px solid #292929;display:flex;justify-content:space-between;gap:15px;color:#777;font-size:13px}
-footer b{color:var(--orange)}
-@media(max-width:700px){
-nav{padding:0 5%;height:70px}
-nav a{margin-left:10px;font-size:12px}
-.hero{flex-direction:column;text-align:center;padding:65px 6%}
-.hero-text{order:1}
-.monster{order:0;width:230px}
-.stats{grid-template-columns:1fr}
-.token-grid{grid-template-columns:1fr}
-section{padding:65px 7%}
-footer{flex-direction:column;text-align:center}
+.hero p{color:#b9b1c6;line-height:1.8;max-width:490px;margin:28px 0;font-size:17px}
+.actions{display:flex;gap:14px;flex-wrap:wrap}
+.btn-outline{border:1px solid #8b42ff;padding:13px 25px;border-radius:30px;color:#fff;font-weight:bold}
+.btn-outline:hover{background:#8b42ff}
+.art{display:flex;justify-content:center;align-items:center;position:relative;min-height:420px}
+.glow{position:absolute;width:330px;height:330px;border-radius:50%;background:#a13cff;filter:blur(100px);opacity:.35}
+.monster{position:relative;width:min(100%,390px);height:390px;border-radius:48% 48% 42% 42%;background:radial-gradient(circle at 35% 20%,#ffbc69,#ff782b 42%,#b83b14 100%);box-shadow:inset -22px -25px 35px #6c210e,0 0 70px #ff762955;transform:rotate(-3deg);border:5px solid #ff9a4c}
+.monster:before,.monster:after{content:"";position:absolute;top:-35px;width:75px;height:110px;background:linear-gradient(120deg,#ffb45c,#e9511c);border-radius:90% 10% 70% 20%;z-index:-1}
+.monster:before{left:35px;transform:rotate(-25deg)}
+.monster:after{right:35px;transform:rotate(25deg) scaleX(-1)}
+.eyes{position:absolute;top:110px;left:50%;transform:translateX(-50%);display:flex;gap:48px}
+.eye{width:75px;height:90px;background:#fff;border-radius:50%;border:5px solid #74240f;position:relative;box-shadow:0 0 15px #fff8}
+.eye:after{content:"";position:absolute;width:25px;height:37px;background:#171020;border-radius:50%;top:30px;left:25px}
+.mouth{position:absolute;top:235px;left:50%;transform:translateX(-50%);width:155px;height:75px;background:#35101a;border-radius:15px 15px 65px 65px;border:5px solid #75220f;overflow:hidden}
+.teeth{position:absolute;top:0;left:12px;width:120px;height:23px;background:repeating-linear-gradient(90deg,#fff 0 18px,#d9d2d2 18px 22px);clip-path:polygon(0 0,100% 0,90% 100%,10% 100%)}
+.coin{position:absolute;bottom:22px;right:-15px;background:linear-gradient(135deg,#ffd56a,#d78a12);width:100px;height:100px;border-radius:50%;border:7px solid #ffed9a;display:grid;place-items:center;color:#512400;font-size:48px;font-weight:1000;box-shadow:0 0 30px #ffb52c88}
+section{padding:95px 8%}
+.section-title{text-align:center;font-size:38px;font-weight:1000;margin-bottom:18px}
+.section-title span{color:var(--orange)}
+.subtitle{text-align:center;color:var(--muted);max-width:600px;margin:0 auto 50px;line-height:1.8}
+.about{background:#100b1b}
+.about-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:linear-gradient(145deg,#1b1229,#100b19);border:1px solid #ffffff12;border-radius:20px;padding:30px;transition:.3s}
+.card:hover{transform:translateY(-7px);border-color:#ff762966}
+.card .symbol{font-size:34px;margin-bottom:20px}
+.card h3{font-size:20px;margin-bottom:12px;color:#ff994e}
+.card p{color:#aaa2b8;line-height:1.8;font-size:14px}
+.token{background:radial-gradient(ellipse at center,#37135a55,transparent 65%)}
+.token-box{max-width:850px;margin:auto;background:#171020;border:1px solid #ffffff18;border-radius:25px;padding:40px}
+.token-row{display:flex;justify-content:space-between;gap:15px;padding:22px 0;border-bottom:1px solid #ffffff13;color:#bdb5c8}
+.token-row strong{color:#fff;text-align:right}
+.token-row:last-child{border:0}
+.big-number{text-align:center;font-size:clamp(38px,7vw,65px);font-weight:1000;color:var(--orange);margin:10px 0 35px}
+.roadmap{background:#100b1b}
+.steps{max-width:800px;margin:auto;display:grid;gap:20px}
+.step{display:flex;gap:22px;background:#1a1226;padding:25px;border-radius:16px;border:1px solid #ffffff12}
+.number{width:45px;height:45px;flex-shrink:0;border-radius:50%;background:#ff7629;color:#160b08;display:grid;place-items:center;font-weight:1000}
+.step h3{margin-bottom:8px}
+.step p{color:#aaa2b8;line-height:1.7;font-size:14px}
+.community{text-align:center;background:radial-gradient(ellipse at center,#54208055,transparent 70%)}
+.community h2{font-size:clamp(35px,6vw,58px);margin-bottom:20px}
+.community p{color:#b9b1c6;margin-bottom:30px;line-height:1.8}
+footer{padding:35px 8%;border-top:1px solid #ffffff15;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#898194;font-size:13px}
+footer strong{color:var(--orange)}
+@media(max-width:750px){
+header{padding:0 5%;height:70px}
+nav{gap:12px;font-size:11px}
+header .btn{display:none}
+.hero{grid-template-columns:1fr;text-align:center;padding:65px 6% 40px}
+.hero p{margin:25px auto}
+.actions{justify-content:center}
+.art{min-height:360px}
+.monster{width:290px;height:290px}
+.eyes{top:80px;gap:35px}
+.eye{width:60px;height:70px}
+.eye:after{width:20px;height:30px;left:20px;top:22px}
+.mouth{top:175px;width:125px;height:60px}
+.coin{width:75px;height:75px;font-size:35px}
+.about-grid{grid-template-columns:1fr}
+section{padding:70px 6%}
+.token-box{padding:25px}
+.token-row{font-size:13px}
 }
 </style>
 </head>
 <body>
-<nav>
+
+<header>
 <div class="logo">MUGLOR</div>
-<div>
+<nav>
 <a href="#about">About</a>
-<a href="#token">Token</a>
+<a href="#token">Tokenomics</a>
+<a href="#roadmap">Roadmap</a>
 <a href="#community">Community</a>
-</div>
 </nav>
-
-<header class="hero">
-<div class="hero-text">
-<div class="tag">THE NEXT MEME LEGEND</div>
-<h1>THE MONSTER<br>HAS <span>ARRIVED.</span></h1>
-<p>Meet MUGLOR — the orange monster taking over the meme universe. One monster. One community. One billion tokens.</p>
-<a class="btn" href="https://t.me/+Chu3CrjNqu00NTU0" target="_blank" rel="noopener">JOIN THE COMMUNITY ↗</a>
-</div>
-
-<svg class="monster" viewBox="0 0 400 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Original orange MUGLOR monster">
-<ellipse cx="200" cy="390" rx="125" ry="17" fill="#ff6b16" opacity=".2"/>
-<path d="M92 154 L55 48 L145 100 Q200 65 255 100 L345 48 L308 165 Q345 225 315 305 Q280 375 200 375 Q120 375 85 305 Q55 225 92 154Z" fill="#ff741e" stroke="#ff9a42" stroke-width="8" stroke-linejoin="round"/>
-<path d="M107 154 L82 80 L145 120Z" fill="#ff9a42"/>
-<path d="M293 154 L318 80 L255 120Z" fill="#ff9a42"/>
-<path d="M125 200 Q155 170 183 200 L178 248 Q145 264 122 236Z" fill="#fff"/>
-<path d="M217 200 Q245 170 275 200 L278 236 Q255 264 222 248Z" fill="#fff"/>
-<ellipse cx="157" cy="220" rx="12" ry="19" fill="#17100c"/>
-<ellipse cx="245" cy="220" rx="12" ry="19" fill="#17100c"/>
-<path d="M140 283 Q200 340 260 283 Q250 350 200 348 Q150 345 140 283Z" fill="#32140a"/>
-<path d="M170 300 L185 322 L198 302 L214 322 L231 299" fill="none" stroke="#fff" stroke-width="8" stroke-linejoin="round"/>
-<path d="M115 315 L72 355 M285 315 L328 355" stroke="#ff741e" stroke-width="23" stroke-linecap="round"/>
-<path d="M155 365 L145 395 M245 365 L255 395" stroke="#ff741e" stroke-width="26" stroke-linecap="round"/>
-<path d="M160 112 L170 78 M240 112 L230 78" stroke="#ffb16d" stroke-width="9" stroke-linecap="round"/>
-</svg>
+<a class="btn" href="https://t.me/+Chu3CrjNqu00NTU0">JOIN US</a>
 </header>
 
+<main>
+<div class="hero">
+<div>
+<div class="tag">WELCOME TO THE MONSTER UNIVERSE</div>
+<h1>THE MONSTER<br><span>HAS ARRIVED.</span></h1>
+<p>Meet MUGLOR — a fearless orange monster entering the meme coin universe. A community-driven project built for fun, creativity and a wild journey.</p>
+<div class="actions">
+<a class="btn" href="https://t.me/+Chu3CrjNqu00NTU0">JOIN THE COMMUNITY</a>
+<a class="btn-outline" href="#about">DISCOVER MUGLOR</a>
+</div>
+</div>
+<div class="art">
+<div class="glow"></div>
+<div class="monster">
+<div class="eyes"><div class="eye"></div><div class="eye"></div></div>
+<div class="mouth"><div class="teeth"></div></div>
+</div>
+<div class="coin">M</div>
+</div>
+</div>
+
 <section class="about" id="about">
-<div class="section-tag">01 / THE STORY</div>
-<h2>MEET THE MONSTER.</h2>
-<p>MUGLOR is more than a meme. It is a community-powered monster built for internet culture, creativity and fun. Join the movement and help MUGLOR grow into a legendary name in the meme universe.</p>
-<div class="stats">
-<div class="stat"><strong>1 BILLION</strong><span>TOTAL TOKEN SUPPLY</span></div>
-<div class="stat"><strong>MUGLOR</strong><span>TOKEN NAME</span></div>
-<div class="stat"><strong>COMMUNITY</strong><span>POWERED PROJECT</span></div>
+<h2 class="section-title">MEET <span>MUGLOR</span></h2>
+<p class="subtitle">Not just another monster. MUGLOR is a character, a community and a new adventure in the meme coin world.</p>
+<div class="about-grid">
+<div class="card"><div class="symbol">👾</div><h3>THE MONSTER</h3><p>An unforgettable orange creature with a big personality and a bold identity.</p></div>
+<div class="card"><div class="symbol">🔥</div><h3>THE ENERGY</h3><p>Built around creativity, internet culture and the power of an active community.</p></div>
+<div class="card"><div class="symbol">🌍</div><h3>THE COMMUNITY</h3><p>Everyone is welcome to join the MUGLOR journey and help shape its future.</p></div>
 </div>
 </section>
 
-<section id="token">
-<div class="section-tag">02 / TOKENOMICS</div>
-<h2>THE TOKEN.</h2>
-<div class="token-grid">
-<div class="token-card"><h3>1,000,000,000</h3><p>Total supply — one billion MUGLOR tokens.</p></div>
-<div class="token-card"><h3>Coming Soon</h3><p>Launch details and verified contract information will be announced officially.</p></div>
-<div class="token-card"><h3>Solana</h3><p>Planned blockchain network. Final network confirmation is pending.</p></div>
-<div class="token-card"><h3>Community First</h3><p>Built around community participation and meme culture.</p></div>
+<section class="token" id="token">
+<h2 class="section-title">TOKEN<span>OMICS</span></h2>
+<p class="subtitle">Simple numbers. One monster. A community-driven vision.</p>
+<div class="token-box">
+<div class="big-number">1,000,000,000</div>
+<div class="token-row"><span>Token Name</span><strong>MUGLOR</strong></div>
+<div class="token-row"><span>Total Supply</span><strong>1 Billion</strong></div>
+<div class="token-row"><span>Blockchain</span><strong>Solana — Planned</strong></div>
+<div class="token-row"><span>Contract Address</span><strong>To Be Announced</strong></div>
+<div class="token-row"><span>Project Type</span><strong>Meme Coin</strong></div>
+</div>
+</section>
+
+<section class="roadmap" id="roadmap">
+<h2 class="section-title">THE <span>ROADMAP</span></h2>
+<p class="subtitle">The journey is just beginning. These are our planned milestones.</p>
+<div class="steps">
+<div class="step"><div class="number">01</div><div><h3>THE BIRTH</h3><p>Build the MUGLOR identity, website and community.</p></div></div>
+<div class="step"><div class="number">02</div><div><h3>COMMUNITY POWER</h3><p>Grow our social presence and connect with meme lovers.</p></div></div>
+<div class="step"><div class="number">03</div><div><h3>TOKEN LAUNCH</h3><p>Prepare token deployment and publish verified contract details.</p></div></div>
+<div class="step"><div class="number">04</div><div><h3>THE NEXT LEVEL</h3><p>Explore partnerships, community events and future expansion.</p></div></div>
 </div>
 </section>
 
 <section class="community" id="community">
-<div class="section-tag">03 / JOIN THE MOVEMENT</div>
-<h2>BE PART OF THE LEGEND.</h2>
-<p>The monster is waiting. Join the official MUGLOR Telegram community and be part of the journey.</p>
-<a class="btn" href="https://t.me/+Chu3CrjNqu00NTU0" target="_blank" rel="noopener">JOIN MUGLOR TELEGRAM ↗</a>
+<h2>JOIN THE <span style="color:#ff7629">MONSTER</span></h2>
+<p>The MUGLOR community is waiting for you.<br>Be part of the story from the beginning.</p>
+<a class="btn" href="https://t.me/+Chu3CrjNqu00NTU0">JOIN TELEGRAM</a>
 </section>
+</main>
 
 <footer>
-<div><b>MUGLOR</b> — THE MONSTER HAS ARRIVED.</div>
-<div>© 2026 MUGLOR. MEME POWERED.</div>
+<div><strong>MUGLOR</strong> — THE MONSTER HAS ARRIVED</div>
+<div>© 2026 MUGLOR. All rights reserved.</div>
 </footer>
+
 </body>
 </html>
