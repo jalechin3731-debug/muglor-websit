@@ -4,46 +4,123 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MUGLOR - MUGLOR | Official Website  </title>
+<meta name="theme-color" content="#090909">
+<title>MUGLOR — The Monster Has Arrived</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#100d20;color:white;font-family:Arial,sans-serif;text-align:center}
-header{padding:25px;background:#19142d}
-.logo{font-size:38px;font-weight:bold;color:#d9a8ff}
-.hero{padding:75px 20px}
-h1{font-size:55px;color:#d9a8ff;margin:10px}
-p{font-size:18px;line-height:1.7;color:#ddd}
-button{background:#b66cff;color:#160d25;border:0;padding:16px 30px;border-radius:30px;font-weight:bold;font-size:17px}
-section{padding:35px 20px}
-.card{background:#211936;padding:25px;margin:15px auto;border-radius:18px;max-width:500px}
-a{color:#d9a8ff}
-footer{padding:30px;color:#aaa}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#090909;color:#fff;font-family:'Space Grotesk',sans-serif;overflow-x:hidden}
+:root{--orange:#ff6b16;--muted:#aaa}
+nav{height:80px;display:flex;align-items:center;justify-content:space-between;padding:0 7%;border-bottom:1px solid #252525}
+.logo{font-size:27px;font-weight:800;letter-spacing:2px;color:var(--orange)}
+nav a{color:white;text-decoration:none;margin-left:25px;font-size:14px}
+.btn{display:inline-block;background:var(--orange);color:#111;padding:14px 25px;border-radius:8px;font-weight:800;text-decoration:none;transition:.2s}
+.btn:hover{background:#ff914e;transform:translateY(-3px)}
+.hero{min-height:650px;display:flex;align-items:center;justify-content:space-between;padding:70px 9%;gap:35px;background:radial-gradient(ellipse at 75% 45%,#3b1a0c 0%,#090909 55%)}
+.hero-text{max-width:570px}
+.tag{color:var(--orange);font-weight:700;letter-spacing:4px;font-size:12px}
+h1{font-size:clamp(48px,8vw,88px);line-height:.98;margin:25px 0;font-weight:800;letter-spacing:-4px}
+h1 span{color:var(--orange)}
+.hero p{color:#bbb;font-size:17px;line-height:1.8;margin-bottom:30px}
+.monster{width:min(390px,85vw);filter:drop-shadow(0 0 45px #ff641b66);animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-17px) rotate(2deg)}}
+section{padding:90px 9%}
+.section-tag{color:var(--orange);letter-spacing:3px;font-size:12px;font-weight:700}
+h2{font-size:clamp(35px,5vw,55px);margin:15px 0 25px}
+.about{background:#111}
+.about p{color:#bbb;line-height:1.9;max-width:760px;font-size:17px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:45px}
+.stat,.token-card{background:#171717;border:1px solid #303030;border-radius:16px;padding:28px}
+.stat strong{display:block;color:var(--orange);font-size:30px;margin-bottom:8px}
+.stat span{color:#aaa;font-size:13px}
+.token-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:35px}
+.token-card h3{color:var(--orange);font-size:25px;margin-bottom:10px}
+.token-card p{color:#bbb;line-height:1.6}
+.community{text-align:center;background:radial-gradient(ellipse at center,#3b1a0c,#090909 70%)}
+.community p{color:#bbb;margin:0 auto 30px;max-width:600px;line-height:1.8}
+footer{padding:30px 7%;border-top:1px solid #292929;display:flex;justify-content:space-between;gap:15px;color:#777;font-size:13px}
+footer b{color:var(--orange)}
+@media(max-width:700px){
+nav{padding:0 5%;height:70px}
+nav a{margin-left:10px;font-size:12px}
+.hero{flex-direction:column;text-align:center;padding:65px 6%}
+.hero-text{order:1}
+.monster{order:0;width:230px}
+.stats{grid-template-columns:1fr}
+.token-grid{grid-template-columns:1fr}
+section{padding:65px 7%}
+footer{flex-direction:column;text-align:center}
+}
 </style>
 </head>
 <body>
-<header><div class="logo">MUGLOR 🚀</div></header>
-<main>
-<div class="hero">
-<h1>WELCOME TO MUGLOR</h1>
-<p>The next generation meme coin.<br>Community, memes and crypto culture.</p>
-<button onclick="window.open('https://t.me/+Chu3CrjNqu00NTU0','_blank')">JOIN TELEGRAM</button>
+<nav>
+<div class="logo">MUGLOR</div>
+<div>
+<a href="#about">About</a>
+<a href="#token">Token</a>
+<a href="#community">Community</a>
 </div>
-<section>
-<div class="card">
-<h2>About MUGLOR</h2>
-<p>MUGLOR is a community-driven meme coin project built for fun, creativity and community growth.</p>
+</nav>
+
+<header class="hero">
+<div class="hero-text">
+<div class="tag">THE NEXT MEME LEGEND</div>
+<h1>THE MONSTER<br>HAS <span>ARRIVED.</span></h1>
+<p>Meet MUGLOR — the orange monster taking over the meme universe. One monster. One community. One billion tokens.</p>
+<a class="btn" href="https://t.me/+Chu3CrjNqu00NTU0" target="_blank" rel="noopener">JOIN THE COMMUNITY ↗</a>
 </div>
-<div class="card">
-<h2>Our Community</h2>
-<p>Join our Telegram community and be part of the MUGLOR journey.</p>
-</div>
-<div class="card">
-<h2>Token Information</h2>
-<p>Blockchain: Solana</p>
-<p>Token address: Coming Soon</p>
+
+<svg class="monster" viewBox="0 0 400 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Original orange MUGLOR monster">
+<ellipse cx="200" cy="390" rx="125" ry="17" fill="#ff6b16" opacity=".2"/>
+<path d="M92 154 L55 48 L145 100 Q200 65 255 100 L345 48 L308 165 Q345 225 315 305 Q280 375 200 375 Q120 375 85 305 Q55 225 92 154Z" fill="#ff741e" stroke="#ff9a42" stroke-width="8" stroke-linejoin="round"/>
+<path d="M107 154 L82 80 L145 120Z" fill="#ff9a42"/>
+<path d="M293 154 L318 80 L255 120Z" fill="#ff9a42"/>
+<path d="M125 200 Q155 170 183 200 L178 248 Q145 264 122 236Z" fill="#fff"/>
+<path d="M217 200 Q245 170 275 200 L278 236 Q255 264 222 248Z" fill="#fff"/>
+<ellipse cx="157" cy="220" rx="12" ry="19" fill="#17100c"/>
+<ellipse cx="245" cy="220" rx="12" ry="19" fill="#17100c"/>
+<path d="M140 283 Q200 340 260 283 Q250 350 200 348 Q150 345 140 283Z" fill="#32140a"/>
+<path d="M170 300 L185 322 L198 302 L214 322 L231 299" fill="none" stroke="#fff" stroke-width="8" stroke-linejoin="round"/>
+<path d="M115 315 L72 355 M285 315 L328 355" stroke="#ff741e" stroke-width="23" stroke-linecap="round"/>
+<path d="M155 365 L145 395 M245 365 L255 395" stroke="#ff741e" stroke-width="26" stroke-linecap="round"/>
+<path d="M160 112 L170 78 M240 112 L230 78" stroke="#ffb16d" stroke-width="9" stroke-linecap="round"/>
+</svg>
+</header>
+
+<section class="about" id="about">
+<div class="section-tag">01 / THE STORY</div>
+<h2>MEET THE MONSTER.</h2>
+<p>MUGLOR is more than a meme. It is a community-powered monster built for internet culture, creativity and fun. Join the movement and help MUGLOR grow into a legendary name in the meme universe.</p>
+<div class="stats">
+<div class="stat"><strong>1 BILLION</strong><span>TOTAL TOKEN SUPPLY</span></div>
+<div class="stat"><strong>MUGLOR</strong><span>TOKEN NAME</span></div>
+<div class="stat"><strong>COMMUNITY</strong><span>POWERED PROJECT</span></div>
 </div>
 </section>
-</main>
-<footer>© 2026 MUGLOR. All rights reserved.</footer>
+
+<section id="token">
+<div class="section-tag">02 / TOKENOMICS</div>
+<h2>THE TOKEN.</h2>
+<div class="token-grid">
+<div class="token-card"><h3>1,000,000,000</h3><p>Total supply — one billion MUGLOR tokens.</p></div>
+<div class="token-card"><h3>Coming Soon</h3><p>Launch details and verified contract information will be announced officially.</p></div>
+<div class="token-card"><h3>Solana</h3><p>Planned blockchain network. Final network confirmation is pending.</p></div>
+<div class="token-card"><h3>Community First</h3><p>Built around community participation and meme culture.</p></div>
+</div>
+</section>
+
+<section class="community" id="community">
+<div class="section-tag">03 / JOIN THE MOVEMENT</div>
+<h2>BE PART OF THE LEGEND.</h2>
+<p>The monster is waiting. Join the official MUGLOR Telegram community and be part of the journey.</p>
+<a class="btn" href="https://t.me/+Chu3CrjNqu00NTU0" target="_blank" rel="noopener">JOIN MUGLOR TELEGRAM ↗</a>
+</section>
+
+<footer>
+<div><b>MUGLOR</b> — THE MONSTER HAS ARRIVED.</div>
+<div>© 2026 MUGLOR. MEME POWERED.</div>
+</footer>
 </body>
 </html>
